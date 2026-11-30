@@ -5,6 +5,13 @@ const HALAMAN_STATIS = ["index.html", "profil.html"];
 const BUKAN_ARTIKEL = new Set(["template-artikel.html", "index.html", "profil.html"]);
 
 const ada = async (f) => access(f).then(() => true, () => false);
+const escapeXml = (str) =>
+  str
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
 
 const urls = ["/"];
 
@@ -22,12 +29,12 @@ for (const f of artikelHtml) {
 }
 
 const isi = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schema/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls
-  .map((u) => `  <url>\n    <loc>${BASE_URL}${encodeURI(u)}</loc>\n  </url>`)
+  .map((u) => `  <url>\n    <loc>${escapeXml(BASE_URL + encodeURI(u))}</loc>\n  </url>`)
   .join("\n")}
 </urlset>
 `;
 
-await writeFile("sitemap.xml", isi);
-console.log(`sitemap.xml dibuat dengan ${urls.length} URL`);
+await writeFile("peta-situs.xml", isi);
+console.log(`peta-situs.xml dibuat dengan ${urls.length} URL`);
