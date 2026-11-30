@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'artikel/**'
+      - 'buat-sitemap.mjs'
   workflow_dispatch:
 
 permissions:
@@ -41,7 +42,7 @@ jobs:
 
           shopt -s nullglob
           files=(*.html)
-          [ -f sitemap.xml ] && files+=(sitemap.xml)
+          [ -f peta-situs.xml ] && files+=(peta-situs.xml)
 
           if [ ${#files[@]} -eq 0 ]; then
             echo "Tidak ada file HTML atau sitemap untuk di-commit"
