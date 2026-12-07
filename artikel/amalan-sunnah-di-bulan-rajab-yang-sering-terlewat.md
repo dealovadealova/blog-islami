@@ -3,7 +3,7 @@ title: Amalan Sunnah di Bulan Rajab yang Sering Terlewat
 kategori: Ibadah
 date: 2026-12-07T08:52:00
 thumbnail: /images/Crescent_moon_over_mosque_illust…_7cebc7d3.jpg
-description: Bulan Rajab termasuk empat bulan haram yang dimuliakan dalam Islam. Artikel ini membahas dasar kemuliaannya dalam Al-Qur'an, amalan sunnah yang dianjurkan dan bersandar pada dalil sahih, serta amalan yang sering beredar tetapi tidak memiliki dasar yang kuat sehingga perlu dihindari.
+description: Bulan Rajab termasuk empat bulan haram yang dimuliakan dalam Islam. Artikel ini membahas dasar kemuliaannya dalam Al-Qur'an, amalan sunnah yang dianjurkan dan bersandar pada dalil sahih, serta amalan yang sering beredar tetapi tidak memiliki dasar yang kuat sehingga perlu untuk dihindari.
 ---
 
 \# Amalan Sunnah di Bulan Rajab yang Sering Terlewat
