@@ -6,7 +6,7 @@ thumbnail: /images/Clock_and_prayer_mat_by_170d51e8.jpg
 description: Ada dua nikmat yang paling sering kita abaikan, yaitu sehat dan waktu luang. Kita baru merasa kehilangannya ketika keduanya mulai berkurang. Artikel ini mengajak kita merenungi cara memakai nikmat itu, dan bagaimana hati bisa kembali kepada Allah sebelum kesempatan benar-benar habis.
 ---
 
-\# Dua Nikmat yang Sering Kita Lalaikan
+\# Dua Nikmat yang Sering Kita Lalaikan 
 
 \*Tubuh yang bisa berjalan tanpa nyeri, dan waktu yang masih bisa kita pakai hari ini. Dua hal itu terasa biasa, sampai suatu hari kita kehilangannya.\*
 
